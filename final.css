@@ -64,14 +64,8 @@ h4 {
 
 .list {
 	text-align: left;
-}
-
-img {
-	height: 50%;
-	width: 50% ;
-	margin-top: 15px;
-	margin: 0 auto;
-	margin-bottom: 10px
+	margin-top: 0px;
+	margin-bottom: 0px;
 	margin-left: 25%;
 	margin-right: 25%;
 	padding-left: 10px;
@@ -79,11 +73,16 @@ img {
 }
 
 img {
-  transition: transform 0.3s;
+	height: 50%;
+	width: 50%;
+	margin-top: 15px;
+	margin-bottom: 10px;
+	margin-left: 25%;
+	margin-right: 25%;
+	padding-left: 10px;
+	padding-right: 10px;
 }
-img:hover {
-  transform: scale(1.05);
-}
+
 
 #button {
 	text-align: center;
@@ -102,15 +101,22 @@ img:hover {
  .list {
  	float: none;
  	min-width: 90%;
- 	margin-left: 10px;
- 	margin-bottom: 30px;
- 	margin-top: 30px;
- 	padding-left: 10px;
+ 	margin-top: 0px;
+	margin-bottom: 0px;
+	margin-left: 25%;
+	margin-right: 25%;
+	padding-left: 10px;
+	padding-right: 10px;
  	border: 2px solid darkslategrey;
  }
  iframe {
- 	min-width: 90%;
- 	margin-right: 10px;
+ 	min-width: 50%;
+ 	margin-top: 0px;
+	margin-bottom: 0px;
+	margin-left: 25%;
+	margin-right: 25%;
+	padding-left: 10px;
+	padding-right: 10px;
  }
 
  .footer p { /* This is how you add styles for only the p text within the footer. */
